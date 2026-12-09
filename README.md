@@ -109,7 +109,7 @@ Comfortable with monotone stacks, prefix sums, LCA with binary lifting, and deri
 ## 📜 Certifications
 
 [![Oracle](https://img.shields.io/badge/Oracle-OCI_2025_AI_Foundations_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://github.com/21Pradeep08)
-[![NVIDIA](https://img.shields.io/badge/NVIDIA-Fundamentals_of_Deep_Learning-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/21Pradeep08)
+[![NVIDIA](https://img.shields.io/badge/NVIDIA-Fundamentals_of_Deep_Learning-76B900?style=for-the-badge&logo=nvidia&logoColor=white)]([https://github.com/21Pradeep08](https://drive.google.com/file/d/1mxWGxrDdVeBoM2OYhG4_07KB4yBqAQX1/view?usp=sharing))
 
 ---
 
